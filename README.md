@@ -4,8 +4,6 @@ Two-player Quoridor on a 9x9 board with a Pygame interface and three computer le
 
 **Demo video:** <paste link here>
 
-## Screenshots
-<add screenshots here>
 
 ## Install and run
 ```
